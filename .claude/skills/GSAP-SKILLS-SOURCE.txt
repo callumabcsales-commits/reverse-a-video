@@ -1,0 +1,1 @@
+greensock/gsap-skills @ aed9cfd3277740755f6bfc1155c7aa645403b760 (MIT): gsap-core, gsap-timeline, gsap-plugins, gsap-utils, gsap-performance

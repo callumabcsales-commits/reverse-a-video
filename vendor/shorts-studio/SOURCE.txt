@@ -1,0 +1,2 @@
+From the shorts-studio skill (scripts @ f00b519), MIT licence (LICENSE).
+auphonic.py (voice clean-up), mix.py (final level, -14 LUFS), and their helpers _sync.py, _media.py. Unchanged copies.

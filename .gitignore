@@ -1,0 +1,10 @@
+.env
+.venv/
+.engine/
+runs/
+node_modules/
+input/
+.DS_Store
+.claude/skills/motionmaxxing/
+.claude/rav-build-workspace/
+__pycache__/
